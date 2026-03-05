@@ -1,0 +1,17 @@
+None
+meme_dict = {
+            "CRINGE": "Garip ya da utandırıcı bir şey",
+            "LOL": "Komik bir şeye verilen cevap",
+            "GG":"oyunda sen birisini yenersen dediğin kelime",
+            "W/L":"bir şeyde kaardamısın yoksa zarardamısın demek",
+            "AFK": "Klavyeden uzak olmak",
+            "NPC":"Kendi fikri olmayan kişi",
+            }
+
+word = input("Anlamadığınız bir kelime yazın (hepsini büyük harflerle yazın!): ")
+
+
+if word in meme_dict.keys():
+    print(meme_dict[word])
+else:
+    print("Böyle bir kelime bulunamadı")
